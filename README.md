@@ -29,30 +29,24 @@ Automóviles:
 ============
 
 Cada automóvil tiene las siguientes propiedades:
-
-Propiedad             Descripción
--------------------------------------------
-Posición X            Coordenada horizontal
-Posición Y            Coordenada vertical
-Ángulo                Orientación del automóvil
-Velocidad             Entre 0 y 1
-Distancia recorrida   Distancia acumulada
-Estado                Activo o colisionado
-Red neuronal          Red individual del automóvil
-Sensores              Cinco sensores de distancia
+ - Posición X: Coordenada horizontal
+ - Posición Y: Coordenada vertical
+ - Ángulo: Orientación del automóvil
+ - Velocidad: Entre 0 y 1
+ - Distancia recorrida: Distancia acumulada
+ - Estado: Activo o colisionado
+ - Red neuronal: Red individual del automóvil
+ - Sensores: Cinco sensores de distancia
 
 La representación gráfica será una vista superior (2D).
 
 Los parámetros físicos más importantes de cada automóvil son:
-
-Parámetro         Valor       Significado
-------------------------------------------------------
-Largo             28 px       Longitud del automóvil
-Ancho             14 px       Ancho del automóvil
-Velocidad máxima  125 px/s    Velocidad máxima
-Aceleración       100 px/s²   Capacidad de acelerar
-Frenado           180 px/s²   Capacidad de desacelerar
-Ángulo máximo     0,52 rad    Aproximadamente 30°
+ - Largo: 28 px (Longitud del automóvil)
+ - Ancho: 14 px (Ancho del automóvil)
+ - Velocidad máxima: 125 px/s (Velocidad máxima)
+ - Aceleración: 100 px/s² (Capacidad de acelerar)
+ - Frenado: 180 px/s² (Capacidad de desacelerar)
+ - Ángulo máximo: 0,52 rad (Aproximadamente 30°)
 
 La velocidad se expresa en píxeles por segundo. Esto es importante porque se utiliza el tiempo transcurrido entre actualizaciones para que el movimiento no dependa de los FPS de la computadora.
 
@@ -64,11 +58,11 @@ Los sensores están distribuidos de la siguiente manera:
 
 Sensor      Ubicación            Dirección             
 ----------------------------------------------
-S1          Lateral izquierdo    90° izquierda
-S2          Lateral derecho      90° derecha
-S3          Frente izquierdo     45° izquierda
-S4          Frente central       0°
-S5          Frente derecho       45° derecha
+S1: Lateral izquierdo (90° izquierda)
+S2: Lateral derecho   (90° derecha)
+S3: Frente izquierdo  (45° izquierda)
+S4: Frente central    (0°)
+S5: Frente derecho    (45° derecha)
 
 Los cinco sensores devuelven valores normalizados entre 0 y 1.
  - 0: el borde está inmediatamente delante del sensor.
