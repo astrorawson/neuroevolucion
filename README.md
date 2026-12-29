@@ -55,9 +55,6 @@ Sensores:
 ---------
 Cada vehículo tiene cinco sensores que miden la distancia hasta el borde más próximo de la pista.
 Los sensores están distribuidos de la siguiente manera:
-
-Sensor      Ubicación            Dirección             
-----------------------------------------------
 S1: Lateral izquierdo (90° izquierda)
 S2: Lateral derecho   (90° derecha)
 S3: Frente izquierdo  (45° izquierda)
@@ -75,7 +72,8 @@ Método para detectar los bordes:
 Uno de los métodos más sencillos de implementar es el de ray casting mediante muestreo incremental.
 
 El procedimiento es como sigue:
- - Obtener la posición inicial del sensor. - Calcular la dirección del rayo.
+ - Obtener la posición inicial del sensor.
+ - Calcular la dirección del rayo.
  - Avanzar progresivamente a lo largo del rayo.
  - Comprobar si cada nueva posición continúa dentro de la pista.
  - Cuando el punto salga de la superficie transitable, registrar la distancia.
