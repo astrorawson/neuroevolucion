@@ -1,6 +1,10 @@
-﻿# neuroevolucion
+﻿# Neuroevolucion
 Ejemplo de Neuroevolución: una técnica de inteligencia artificial que combina redes neuronales artificiales con algoritmos evolutivos para conseguir que un sistema aprenda a realizar una tarea sin necesidad de datos de entrenamiento previamente etiquetados. 
 En este caso, se implementa un simulador en Python en el que 20 automóviles autónomos aprenden progresivamente a conducir por una pista cerrada, utilizando exclusivamente sus cinco sensores de distancia.
+
+
+<img width="1491" height="997" alt="image" src="https://github.com/user-attachments/assets/5b001c5f-474c-4a3e-b651-2ef7882059e8" />
+
 
 Componentes principales:
 ------------------------
