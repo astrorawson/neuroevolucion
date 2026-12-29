@@ -99,4 +99,8 @@ Para implementar este proyecto se necesita un entorno con Python 3.13 o superior
  - Numpy
  - Tensorflow
 
-    
+  <img width="1492" height="1011" alt="image" src="https://github.com/user-attachments/assets/3a86362f-a184-4c2e-a20b-b263cdca1466" />
+
+  
+<img width="1492" height="1013" alt="image" src="https://github.com/user-attachments/assets/8a2bfedc-de71-4851-bc21-9ad1197be5ac" />
+  
