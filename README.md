@@ -52,7 +52,7 @@ La velocidad se expresa en píxeles por segundo. Esto es importante porque se ut
 
 
 Sensores:
----------
+=========
 Cada vehículo tiene cinco sensores que miden la distancia hasta el borde más próximo de la pista.
 Los sensores están distribuidos de la siguiente manera:
 S1: Lateral izquierdo (90° izquierda)
@@ -84,7 +84,7 @@ La precisión depende del tamaño del incremento. Se utiliza inicialmente un inc
 
 
 Red neuronal:
--------------
+=============
 La red neuronal de cada vehículo es una red feedforward con una capa de entrada, dos capas ocultas y una capa de salida
 La capa de entrada consta de cinco neuronas, una para cada uno de los sensores
 La primera capa oculta consta de ocho neuronas, completamente conectada con la capa de entrada y ReLU como función de activación
@@ -93,7 +93,7 @@ La capa de salida consta de dos neuronas, completamente conectadas con la capa a
 
 
 Requerimientos:
----------------
+===============
 Para implementar este proyecto se necesita un entorno con Python 3.13 o superior, que contenga las siguientes librerías:
  - Pygame
  - Numpy
